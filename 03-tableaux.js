@@ -48,6 +48,10 @@ minimum([3, 7, 2, 9, 1]);
 export const moyenne = (tableau) => {
   // à compléter
   let add = 0;
+  if(tableau.length === 0){
+    add = null
+    return add
+  }
   tableau.forEach( (t) =>{
     add = add + t; 
   })
@@ -55,7 +59,7 @@ export const moyenne = (tableau) => {
   return add/tableau.length;
 }
 moyenne([2, 4, 6]);
-moyenne([]);
+console.log(moyenne([]));
 
 /**
  * Retourne true si la valeur est présente dans le tableau, false sinon.
@@ -68,16 +72,23 @@ moyenne([]);
 export const contient = (tableau, valeur) => {
   // à compléter
   for(let i=0; i< tableau.length; i++){
-     if (tableau[i] === valeur){
+    if(tableau[i] === undefined){
+      tableau = null
+      
+      return tableau
+  
+    }if (tableau[i] === valeur){
         console.log(tableau[i]);
         return true
-     } 
+     }else{
+      return false
+     }
   }
-  console.log(`tabContient: ${tableau.length}`)
+  
 }
 contient([1, 2, 3], 2);
 contient([1, 2, 3], 5);
-contient([])
+(contient([]))
 
 /**
  * Retourne le nombre de fois que la valeur apparaît dans le tableau.
