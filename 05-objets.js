@@ -51,7 +51,8 @@ export const trierParNom = (personnes) => {
     }
   })
   console.log(personnes)
-  // const per = personnes.sort((a, b) => a.nom.localeCompare(b.nom, "fr", {sensitivty: "base"}))
+  return personnes
+  // const per = personnes.sort((a, b) => a.nom.localeCompare(b.nom, "fr", {sensitivity: "base"}))
   // console.log(per)
   // return per
   
