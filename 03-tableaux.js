@@ -72,23 +72,21 @@ console.log(moyenne([]));
 export const contient = (tableau, valeur) => {
   // à compléter
   for(let i=0; i< tableau.length; i++){
-    if(tableau[i] === undefined){
-      tableau = null
+    if(tableau.length === 0){
       
-      return tableau
-  
+      return tableau.length
     }if (tableau[i] === valeur){
         console.log(tableau[i]);
         return true
      }else{
-      return false
+        return false
      }
+     
   }
   
 }
 contient([1, 2, 3], 2);
 contient([1, 2, 3], 5);
-(contient([]))
 
 /**
  * Retourne le nombre de fois que la valeur apparaît dans le tableau.
@@ -103,7 +101,11 @@ export const compter = (tableau, valeur) => {
   tableau.forEach(t => {
     if(t === valeur){
       nbre++;
-    }   
+    }else if(valeur === undefined){
+      nbre = nbre
+    }else if(tableau.length === 0){
+      nbre = null
+    }
   });
   console.log(`compternbre [${tableau}]: ${nbre}`)
   return nbre 
@@ -122,10 +124,10 @@ console.log(compter([], 2))
  */
 export const inverser = (tableau) => {
   // à compléter
-  // let verse = [];
+  let verse = [];
   let j = 0;
-  for (let index = tableau.length; index >= 0; index--) {
-    let verse = []
+  for (let index = 3; index >= 0; index--) {
+    // let verse = []
     verse.push(tableau[index]);
     verse = verse.slice(1)
     j++ 

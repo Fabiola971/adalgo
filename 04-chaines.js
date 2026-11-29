@@ -47,7 +47,7 @@ export const compterVoyelles = (chaine) => {
   let j = 0;
   for (let index = 0; index < chaine.length; index++) {
     if(voyelles.includes(chaine[index])){
-      j++;
+      j++; 
     }
   }
   console.log(`j:${j}`)
