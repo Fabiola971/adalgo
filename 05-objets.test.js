@@ -5,11 +5,11 @@ import { fullName, filtrerParAge, trierParNom, grouperParVille, statistiques, pr
 // Plus d'indications sur les cas — choisis toi-même ce qui est pertinent à tester.
 
 describe("fullName", () => {
-  it.todo("à compléter")
+  it.todo("retourne le nom et le prénom complet de l'objet")
 })
 
 describe("filtrerParAge", () => {
-  it.todo("à compléter")
+  it.todo("retourne l'objet dont l'age est superieur à ageMin")
 })
 
 describe("trierParNom", () => {
