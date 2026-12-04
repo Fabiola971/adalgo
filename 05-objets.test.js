@@ -5,11 +5,19 @@ import { fullName, filtrerParAge, trierParNom, grouperParVille, statistiques, pr
 // Plus d'indications sur les cas — choisis toi-même ce qui est pertinent à tester.
 
 describe("fullName", () => {
-  it.todo("retourne le nom et le prénom complet de l'objet")
+  it("retourne le nom et le prénom avec un espace entre les deux", () =>{
+    expect(fullName({ prenom: "Ada", nom: "Lovelace" })).toBe("Ada Lovelace")
+  })
 })
 
+
+
+
+
 describe("filtrerParAge", () => {
-  it.todo("retourne l'objet dont l'age est superieur à ageMin")
+  it("retourne l'objet dont l'age >= ageMin", () =>{
+    expect(filtrerParAge([{ nom: "Ada", age: 28 }, { nom: "Alan", age: 17 }], 18)).toEqual([{ nom: "Ada", age: 28 }])
+  })
 })
 
 describe("trierParNom", () => {
