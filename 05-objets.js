@@ -11,7 +11,7 @@
 export const fullName = (personne) => {
   // à compléter
   console.log(`${personne.prenom} ${personne.nom}`)
-  return personne.prenom + personne.nom
+  return `${personne.prenom} ${personne.nom}`;
 }
 fullName({ prenom: "Ada", nom: "Lovelace" });
 
@@ -25,7 +25,7 @@ fullName({ prenom: "Ada", nom: "Lovelace" });
  */
 export const filtrerParAge = (personnes, ageMin) => {
   // à compléter
-  const result = personnes.filter((personne)=> personne.age > ageMin)
+  const result = personnes.filter((personne)=> personne.age >= ageMin)
   console.log(result)
   return result
 }
