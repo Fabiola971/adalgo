@@ -100,10 +100,6 @@ export const compter = (tableau, valeur) => {
   tableau.forEach(t => {
     if(t === valeur){
       nbre++;
-    }else if(valeur === undefined){
-      nbre = nbre
-    }else if(tableau.length === 0){
-      nbre = null
     }
   });
   console.log(`compternbre [${tableau}]: ${nbre}`)
@@ -111,6 +107,7 @@ export const compter = (tableau, valeur) => {
 }
 compter([1, 2, 2, 3, 2], 2)
 compter([1, 2, 2, 3, 2], )
+compter([1, 2, 3], 9)
 console.log(compter([], 2))
 
 /**
