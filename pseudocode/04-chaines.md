@@ -6,7 +6,17 @@ DEBUT
     RETOURNER chaine
 FIN
 
-
+PALINDROME
+VARIABLE
+    chaine: STRING
+    palind:
+DEBUT
+    palind = chaine.split.reverse.join()
+    SI chaine = palind ALORS
+        RETOURNER true
+    FIN SINON
+        RETOURNER false
+FIN
 
 COMPTER VOYELLES
 VARIABLE
