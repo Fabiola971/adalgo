@@ -121,19 +121,14 @@ console.log(compter([], 2))
 export const inverser = (tableau) => {
   // à compléter
   let verse = [];
-  let j = 0;
-  for (let index = 3; index >= 0; index--) {
-    // let verse = []
+  for (let index = 2; index >= 0; index--) {
     verse.push(tableau[index]);
-    verse = verse.slice(1)
-    j++ 
     console.log(`verse: ${verse}`)
-    return verse;
   }
+  console.log(`verse: ${verse} and ${j}`)
   return verse;
 }
 inverser([1, 2, 3])
-// inverser(t)
 /**
  * [FACULTATIF]
  * Retourne un nouveau tableau sans les doublons, dans l'ordre d'apparition.
