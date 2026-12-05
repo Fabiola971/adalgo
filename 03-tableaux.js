@@ -71,22 +71,21 @@ console.log(moyenne([]));
  */
 export const contient = (tableau, valeur) => {
   // à compléter
-  for(let i=0; i< tableau.length; i++){
-    if(tableau.length === 0){
-      
-      return tableau.length
-    }if (tableau[i] === valeur){
-        console.log(tableau[i]);
-        return true
-     }else{
-        return false
-     }
-     
+  for(let i=0; i < tableau.length; i++){
+    if(tableau[i] === valeur){
+      return true
+    }else if(valeur === undefined){
+      return false
+    }else if(tableau.length === 0){
+      return false
+    }
   }
-  
+  return false
 }
 contient([1, 2, 3], 2);
 contient([1, 2, 3], 5);
+contient([1, 2, 3], );
+contient([], 3);
 
 /**
  * Retourne le nombre de fois que la valeur apparaît dans le tableau.
@@ -134,9 +133,10 @@ export const inverser = (tableau) => {
     console.log(`verse: ${verse}`)
     return verse;
   }
-  
+  return verse;
 }
 inverser([1, 2, 3])
+// inverser(t)
 /**
  * [FACULTATIF]
  * Retourne un nouveau tableau sans les doublons, dans l'ordre d'apparition.
