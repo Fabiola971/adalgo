@@ -1,4 +1,14 @@
 INVERSER CHAINES
+VARIABLES
+    chaine: STRING
+DEBUT
+    chaine.split.reverse.join()
+    RETOURNER chaine
+FIN
+
+
+
+COMPTER VOYELLES
 VARIABLE
     chaine: []
     voyelles:STRING
