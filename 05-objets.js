@@ -10,10 +10,16 @@
  */
 export const fullName = (personne) => {
   // à compléter
+  if(personne.prenom === "" || personne.nom === ""){
+    return undefined
+  }
   console.log(`${personne.prenom} ${personne.nom}`)
   return `${personne.prenom} ${personne.nom}`;
 }
 fullName({ prenom: "Ada", nom: "Lovelace" });
+console.log(fullName({ prenom: "", nom: "Lovelace" }));
+
+fullName({ prenom: "Ada", nom: 8 });
 
 /**
  * Reçoit un tableau de { nom, age } et retourne ceux dont l'âge est >= ageMin.

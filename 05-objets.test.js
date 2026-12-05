@@ -5,13 +5,13 @@ import { fullName, filtrerParAge, trierParNom, grouperParVille, statistiques, pr
 // Plus d'indications sur les cas — choisis toi-même ce qui est pertinent à tester.
 
 describe("fullName", () => {
-  it("retourne le nom et le prénom avec un espace entre les deux", () =>{
+  it("retourne le prénom et le nom avec un espace entre les deux", () =>{
     expect(fullName({ prenom: "Ada", nom: "Lovelace" })).toBe("Ada Lovelace")
   })
+  it("retourne undefined si le prenom ou le nom sont '' ", () =>{
+    expect(fullName({ prenom: "", nom: "Lovelace" })).toBe( undefined)
+  })
 })
-
-
-
 
 
 describe("filtrerParAge", () => {
