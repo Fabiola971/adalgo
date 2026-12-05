@@ -26,6 +26,25 @@ DEBUT
         RETOURNER min
 FIN
 
+CONTIENT
+VARIABLE
+    tableau: []
+    valeur: ENTIER
+DEBUT
+    POUR i ← 0 à tableau.length
+        SI tableau[i] === valeur ALORS
+            RETOUNER true
+        FIN SI
+        SINON SI valeur === undefined ALORS
+            RETOURNER false
+        FIN SINON SI
+        SINON SI tableau.length === 0 ALORS
+            RETOURNER false
+        FIN SINON SI
+    FIN POUR
+        REOURNER FALSE
+FIN
+
 INVERSER
 VARIABLE
     tableau: []
