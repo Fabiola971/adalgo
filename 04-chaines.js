@@ -28,13 +28,12 @@ export const estPalindrome = (chaine) => {
   let palind = chaine.split("").reverse().join("");
   if(chaine === palind){
     return true;
-
-  }else{
+  }
     return false;
-  } 
 }
 console.log(estPalindrome("kayak"));
 console.log(estPalindrome("bonjour"));
+console.log(estPalindrome("f"));
 
 /**
  * Retourne le nombre de voyelles dans la chaîne (a, e, i, o, u, y).

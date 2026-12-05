@@ -16,7 +16,15 @@ describe("inverserChaine", () => {
 
 // Cas à couvrir : palindrome, non-palindrome, un seul caractère.
 describe("estPalindrome", () => {
-  it.todo("à compléter")
+  it("Retourne true si la chaîne se lit de la même façon dans les deux sens", ()=>{
+    expect(estPalindrome("kayak")).toBe(true)
+  })
+  it("Retourne false si la chaîne ne se lit pasn de la même façon dans les deux sens", ()=>{
+    expect(estPalindrome("bonjour")).toBe(false)
+  })
+  it("retourne true pour un seul caractère", () =>{
+    expect(estPalindrome("f")).toBe(true)
+  })
 })
 
 // Cas à couvrir : chaîne avec voyelles, chaîne sans voyelle.
