@@ -15,6 +15,7 @@ export const inverserChaine = (chaine) => {
   return chaine;
 }
 inverserChaine("bonjour");
+inverserChaine("");
 
 /**
  * Retourne true si la chaîne se lit de la même façon dans les deux sens.
