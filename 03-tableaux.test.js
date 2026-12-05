@@ -73,8 +73,8 @@ describe("compter", () => {
   it("fonctionne avec un seul élément", () => {
     expect(compter([10], 10)).toEqual(1)
   })
-  it("retourne null si le tableau est vide", () => {
-    expect(compter([], 5)).toEqual(null)
+  it("retourne 0 si le tableau est vide", () => {
+    expect(compter([], 5)).toBe(0)
   })
 })
 
