@@ -54,8 +54,8 @@ export const compterVoyelles = (chaine) => {
   return j  
 }
 compterVoyelles("bonjour");
-compterVoyelles("t")
-console.log(compterVoyelles(""))
+compterVoyelles("pst")
+compterVoyelles("")
 /**
  * [FACULTATIF]
  * Met la première lettre en majuscule et le reste en minuscule.
