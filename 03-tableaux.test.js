@@ -47,13 +47,16 @@ describe("moyenne", () => {
 describe("contient", () => {
   // à compléter
   it("retourne true si un élément du tableau = valeur", () => {
-    expect(contient([1, 2, 3], 2)).toEqual(true)
-  })
-  it("retourne null pour un tableau vide", () => {
-    expect(contient([])).toEqual(null)
+    expect(contient([1, 2, 3], 2)).toBe(true)
   })
   it("retourne false si aucun élément du tableau = valeur", () => {
-    expect(contient([1, 2, 3], 4)).toEqual(false)
+    expect(contient([1, 2, 3], 4)).toBe(false)
+  })
+  it("retourne false si la valeur est absente", () => {
+    expect(contient([1, 2, 3], )).toBe(false)
+  })
+  it("retourne false si le tableau est vide", () =>{
+    expect(contient([], 3)).toEqual(false)
   })
 })
 
