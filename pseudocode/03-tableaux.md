@@ -45,6 +45,19 @@ DEBUT
         REOURNER FALSE
 FIN
 
+COMPTER
+VARIABLE
+    tableau: []
+    nobre: ENTIER;
+DEBUT
+    nbre = 0
+    POUR CHAQUE t => tableau
+        SI t === valeur ALORS
+            nbre ++
+        FIN SI
+    FIN POUR CHAQUE
+FIN
+
 INVERSER
 VARIABLE
     tableau: []
