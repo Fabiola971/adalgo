@@ -13,9 +13,23 @@
  * ]) → ["Ada", "Augusta", "Grace"]
  */
 export const tousLesPrenoms = (personnes) => {
-  // à compléter
+  //  à compléter
+  const allNames = []
+ personnes.forEach((pers)=>{
+  pers.prenoms.forEach((p)=>{
+    allNames.push(p)
+  }) 
+ })
+  console.log(allNames)
+  return allNames
 }
+  
+  // const names = personnes.flatMap((p)=> p.prenoms)
+  // console.log(names)
+  // return names
 
+tousLesPrenoms([{ nom: "Lovelace", prenoms: ["Ada", "Augusta"] },
+{ nom: "Hopper", prenoms: ["Grace"] }])
 /**
  * Reçoit un tableau de { nom, notes } où notes est un tableau de nombres.
  * Retourne un tableau de { nom, total } avec le total des notes de chaque étudiante.
