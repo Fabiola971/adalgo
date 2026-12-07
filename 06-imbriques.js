@@ -42,8 +42,22 @@ tousLesPrenoms([{ nom: "Lovelace", prenoms: ["Ada", "Augusta"] },
  */
 export const totalPoints = (etudiantes) => {
   // à compléter
+  let studies= []
+  for(let i=0; i < etudiantes.length; i++){
+    let element = etudiantes[i];
+    let tNotes = 0;
+    let tabNotes = etudiantes[i].notes
+    
+    for(let j=0; j < tabNotes.length; j++){
+      tNotes = tNotes + tabNotes[j];
+      console.log(tNotes)
+    }
+    studies.push({nom: element.nom, total: tNotes}) 
+  }  
+    return studies
 }
-
+totalPoints([{ nom: "Ada", notes: [12, 15, 18] },
+  { nom: "Grace", notes: [10, 14]}])
 /**
  * Reçoit un tableau de { nom, competences } où competences est un tableau de strings.
  * Retourne les noms des étudiantes qui ont la compétence demandée.
