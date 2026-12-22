@@ -70,8 +70,33 @@ totalPoints([{ nom: "Ada", notes: [12, 15, 18] },
  * ], "JS") → ["Ada"]
  */
 export const aMaitriseCompetence = (etudiantes, competence) => {
+  let masters = [];
   // à compléter
+  for (let index = 0; index < etudiantes.length; index++) {
+    let etudiante = etudiantes[index].nom;
+    let skills = etudiantes[index].competences;
+    for (let s = 0; s < skills.length; s++){
+      let skill = skills[s]
+      if(skill === competence){
+        masters.push(etudiante);
+      }  
+    }
+  }
+  console.log(masters)
+  return masters;
 }
+aMaitriseCompetence([
+    { nom: "Ada", competences: ["HTML", "CSS", "JS"] },
+    { nom: "Grace", competences: ["HTML", "Python"] }
+  ], "JS")
+  aMaitriseCompetence([
+    { nom: "Ada", competences: ["HTML", "CSS", "JS"] },
+    { nom: "Grace", competences: ["HTML", "Python"] }
+  ], )
+  aMaitriseCompetence([
+    { nom: "Ada", competences: ["HTML", "CSS", "JS"] },
+    { nom: "Grace", competences: ["HTML", "Python"] }
+  ], "HTML")
 
 /**
  * [FACULTATIF]
