@@ -7,7 +7,12 @@ import { rechercheLineaire, rechercheDict, triBulles, rechercheNative, triNatif,
 // - les cas limites (premier élément, dernier élément, un seul élément)
 
 describe("rechercheLineaire", () => {
-  it.todo("à compléter")
+  it("Retourne l'indice de la valeur dans le tableau", () =>{
+    expect(rechercheLineaire([33, 18, 75, 2], 2)).toEqual(3)
+  })
+  it("Retourne -1 si la valeur est absente", () =>{
+    expect(rechercheLineaire([33, 18, 75, 7], 2)).toEqual(-1)
+  }) 
 })
 
 describe("rechercheDict", () => {
