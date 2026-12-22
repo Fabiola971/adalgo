@@ -28,3 +28,25 @@ DEBUT
     FIN POUR
         return studies
 FIN
+
+A MAITRISE COMPETENCE
+VARIABLES
+    etudiantes: []
+    masters: []
+    etudiante:
+    skills:
+DEBUT
+    let masters
+    POUR index <-- 0 à etudiantes.length
+        let etudiante = etudiantes[index].nom
+        let skills = etudiantes[index].competences
+        POUR s <-- 0 à skills.length
+            let skill = skills[s]
+            SI skill === competence
+                masters.push(etudiante);
+            FIN SI
+        FIN POUR
+    FIN POUR
+        RETOURNER masters
+FIN
+        
