@@ -54,8 +54,12 @@ export const totalPoints = (etudiantes) => {
     }
     studies.push({nom: element.nom, total: tNotes}) 
   }  
+    console.log(studies)
     return studies
 }
+totalPoints([{ nom: "Ada", notes: [12, 15, 18] },
+  { nom: "Grace", notes: [10, 14]}])
+totalPoints([])
 totalPoints([{ nom: "Ada", notes: [12, 15, 18] },
   { nom: "Grace", notes: [10, 14]}])
 /**
@@ -89,13 +93,13 @@ aMaitriseCompetence([
     { nom: "Ada", competences: ["HTML", "CSS", "JS"] },
     { nom: "Grace", competences: ["HTML", "Python"] }
   ], "JS")
-  aMaitriseCompetence([
+aMaitriseCompetence([
     { nom: "Ada", competences: ["HTML", "CSS", "JS"] },
     { nom: "Grace", competences: ["HTML", "Python"] }
   ], )
-  aMaitriseCompetence(
+aMaitriseCompetence(
   [], "HTML")
-  aMaitriseCompetence([
+aMaitriseCompetence([
   ], "HTML")
 
 /**

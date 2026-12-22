@@ -16,6 +16,9 @@ describe("totalPoints", () => {
   expect(totalPoints([{ nom: "Ada", notes: [12, 15, 18] },
   { nom: "Grace", notes: [10, 14]}])).toEqual([{ nom: "Ada", total: 45 }, { nom: "Grace", total: 24 }])
   })
+  it("Retourne un tableau vide", () =>{
+  expect(totalPoints([])).toEqual([])
+  }) 
 })
 
 describe("aMaitriseCompetence", () => {
