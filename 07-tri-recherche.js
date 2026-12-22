@@ -6,7 +6,18 @@
  * Retourne l'indice de la valeur dans le tableau, ou -1 si absente.
  * Sans .indexOf().
  */
-export const rechercheLineaire = (tableau, valeur) => { /* à compléter */ }
+export const rechercheLineaire = (tableau, valeur) => { 
+  /* à compléter */ 
+  for (let index = 0; index < tableau.length; index++) {
+    if(tableau[index] === valeur){
+      return index;
+    }
+  }
+  return -1
+}
+console.log(rechercheLineaire([33, 18, 75, 2], 2))
+console.log(rechercheLineaire([33, 18, 75, 7], 2))
+console.log(rechercheLineaire([33, 18, 75, 2], ))
 
 /**
  * Recherche dichotomique sur un tableau TRIÉ.
