@@ -7,9 +7,8 @@ import { tousLesPrenoms, totalPoints, aMaitriseCompetence, projetsEnRetard, resu
 describe("tousLesPrenoms", () => {
   it("retourne tous les prénoms de l'objet dans un tableau unique", ()=>{
   expect(tousLesPrenoms({ nom: "Lovelace", prenoms: ["Ada", "Augusta"] },
-  { nom: "Hopper", prenoms: ["Grace"] })).toBe(["Ada", "Augusta", "Grace"])
+  { nom: "Hopper", prenoms: ["Grace"] })).toEqual(["Ada", "Augusta", "Grace"])
   })
-
 })
 
 describe("totalPoints", () => {
@@ -20,7 +19,11 @@ describe("totalPoints", () => {
 })
 
 describe("aMaitriseCompetence", () => {
-  it.todo("à compléter")
+  it("Retourne un tableau des noms de chaque étudiante qui ont la compétence demandée", () =>{expect(aMaitriseCompetence([
+    { nom: "Ada", competences: ["HTML", "CSS", "JS"] },
+    { nom: "Grace", competences: ["HTML", "Python"] }
+  ], "JS")).toEqual(["Ada"])
+  })
 })
 
 describe("projetsEnRetard", () => {
