@@ -93,9 +93,9 @@ aMaitriseCompetence([
     { nom: "Ada", competences: ["HTML", "CSS", "JS"] },
     { nom: "Grace", competences: ["HTML", "Python"] }
   ], )
+  aMaitriseCompetence(
+  [], "HTML")
   aMaitriseCompetence([
-    { nom: "Ada", competences: ["HTML", "CSS", "JS"] },
-    { nom: "Grace", competences: ["HTML", "Python"] }
   ], "HTML")
 
 /**

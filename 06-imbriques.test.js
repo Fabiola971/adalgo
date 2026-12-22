@@ -13,16 +13,28 @@ describe("tousLesPrenoms", () => {
 
 describe("totalPoints", () => {
   it("Retourne un tableau de { nom, total } avec le total des notes de chaque étudiante", () =>{
-    expect(totalPoints([{ nom: "Ada", notes: [12, 15, 18] },
+  expect(totalPoints([{ nom: "Ada", notes: [12, 15, 18] },
   { nom: "Grace", notes: [10, 14]}])).toEqual([{ nom: "Ada", total: 45 }, { nom: "Grace", total: 24 }])
   })
 })
 
 describe("aMaitriseCompetence", () => {
-  it("Retourne un tableau des noms de chaque étudiante qui ont la compétence demandée", () =>{expect(aMaitriseCompetence([
+  it("Retourne un tableau des noms de chaque étudiante qui ont la compétence demandée", () =>{
+  expect(aMaitriseCompetence([
     { nom: "Ada", competences: ["HTML", "CSS", "JS"] },
     { nom: "Grace", competences: ["HTML", "Python"] }
   ], "JS")).toEqual(["Ada"])
+  })
+  it("Retourne un tableau vide", () =>{
+  expect(aMaitriseCompetence([
+    
+  ], "JS")).toEqual([])
+  })
+  it("Retourne un tableau vide ", () =>{
+    expect(aMaitriseCompetence([
+    { nom: "Ada", competences: ["HTML", "CSS", "JS"] },
+    { nom: "Grace", competences: ["HTML", "Python"] }
+  ], )).toEqual([]);
   })
 })
 
