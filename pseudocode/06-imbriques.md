@@ -42,7 +42,7 @@ DEBUT
         let skills = etudiantes[index].competences
         POUR s <-- 0 à skills.length
             let skill = skills[s]
-            SI skill === competence
+            SI skill = competence
                 masters.push(etudiante);
             FIN SI
         FIN POUR

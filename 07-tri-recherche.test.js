@@ -12,11 +12,22 @@ describe("rechercheLineaire", () => {
   })
   it("Retourne -1 si la valeur est absente", () =>{
     expect(rechercheLineaire([33, 18, 75, 7], 2)).toEqual(-1)
-  }) 
+  })
+  it("Retourne -1 le tableau est vide", () =>{
+    expect(rechercheLineaire([], 2)).toEqual(-1)
+  })  
 })
 
 describe("rechercheDict", () => {
-  it.todo("à compléter")
+  it("Retourne l'indice du tableau dont la valeur correspond au parametre valeur", () =>{
+    expect(rechercheDict([2, 4, 6, 8, 10], 2)).toEqual(0)
+  })
+  it("Retourne -1 si la valeur est absente du tableau", () =>{
+    expect(rechercheDict([2, 4, 6, 8, 10], 1)).toEqual(-1)
+  }) 
+  it("Retourne -1 si le tableau est vide", () =>{
+    expect(rechercheDict([], 1)).toEqual(-1)
+  }) 
 })
 
 describe("triBulles", () => {
