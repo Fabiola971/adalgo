@@ -17,13 +17,31 @@ export const rechercheLineaire = (tableau, valeur) => {
 }
 console.log(rechercheLineaire([33, 18, 75, 2], 2))
 console.log(rechercheLineaire([33, 18, 75, 7], 2))
-console.log(rechercheLineaire([33, 18, 75, 2], ))
+console.log(rechercheLineaire([], 2))
 
 /**
  * Recherche dichotomique sur un tableau TRIÉ.
  * Retourne l'indice ou -1.
  */
-export const rechercheDict = (tableau, valeur) => { /* à compléter */ }
+export const rechercheDict = (tableau, valeur) => { 
+  /* à compléter */ 
+  let gauche = 0
+  let droite = tableau.length - 1
+
+  while (gauche <= droite) {
+    const milieu = Math.floor((gauche + droite) / 2)
+    if (tableau[milieu] === valeur) return milieu
+    if (tableau[milieu] < valeur) gauche = milieu + 1
+    else droite = milieu - 1
+  }
+  return -1
+}
+console.log(rechercheDict([2, 4, 6, 8, 10], 2))
+console.log(rechercheDict([2, 4, 6, 8, 10], 10))
+console.log(rechercheDict([2, 4, 6, 8, 10], 1))
+console.log(rechercheDict([], 10))
+
+
 
 /**
  * Tri à bulles. Retourne un nouveau tableau trié.
