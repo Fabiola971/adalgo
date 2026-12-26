@@ -33,3 +33,19 @@ DEBUT
         RETOURNER -1
 FIN
 
+TRI A BULLES
+VARIABLES
+    tableau : TABLEAU D'ENTIERS
+    i, t, temp : ENTIER
+
+DEBUT
+    POUR i DE 0 A longueur(tableau) - 1
+        POUR t DE 0 A longueur(tableau) - i - 2
+            SI tableau[t] > tableau[t+1]
+                temp ← tableau[t]
+                tableau[t] ← tableau[t+1]
+                tableau[t+1] ← temp
+            FIN SI
+        FIN POUR
+    FIN POUR
+FIN
