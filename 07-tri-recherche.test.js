@@ -31,7 +31,12 @@ describe("rechercheDict", () => {
 })
 
 describe("triBulles", () => {
-  it.todo("à compléter")
+  it("Retourne un nouveau tableau trié dans l'ordre croissant.", () =>{
+    expect(triBulles([50, 42, 48, 1, 15])).toEqual([ 1, 15, 42, 48, 50 ])
+  })
+  it("Retourne un tableau vide si le tableau est vide.", () =>{
+    expect(triBulles([], 1)).toEqual([])
+  }) 
 })
 
 describe("rechercheNative", () => {

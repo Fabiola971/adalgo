@@ -65,7 +65,6 @@ export const triBulles = (tableau) => {
 triBulles([50, 42, 48, 1, 15]);
 triBulles([48, 1, 15])
 triBulles([]);
-triBulles();
 
 /**
  * [FACULTATIF] Génère un tableau aléatoire de taille éléments,
